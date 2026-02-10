@@ -7,6 +7,9 @@ Education: Undergraduate
 Background: Dave is a full time engineering student in his final year of university at Chico State. He gets decent grades in his classes but often struggles with time management and his heavy workload. He often struggles to understand some of the difficult concepts which come up in his classes and homework. He is very comfortable with technology.
 Goals: Dave would like to find out about tech lending resources, as the laptop he was using during his time at Chico recently bit the dust.
 
+<img width="420" height="600" alt="3a20976a-e640-46ec-8af3-092d5e68c361" src="https://github.com/user-attachments/assets/498874bf-6722-401d-b0ea-933de9685789" />
+
+
 Scenario:
 Dave needs to borrow a laptop as soon as possible and have all the administrative permissions on it so that he can install all the programs he needs for his labs and projects.This is due to the fact that his personal laptop recently stopped working and he does not have the money to afford a new one because of student loans.
 
