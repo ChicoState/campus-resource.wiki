@@ -17,6 +17,8 @@ Education: Undergraduate
 Experience: Alex is familiar with technology and a 3rd year at Chico State. He enjoys spending time with his family on his weekends. He gets good grades and studies very frequently. His hobbies include sports, gambling, and video games. He has long days of classes and has a window of time for his study sessions.
 Goals: He is looking to book a room so that he can have his quiet space to study.
 
+<img width="420" height="420" alt="ChatGPT Image Feb 10, 2026, 02_06_08 PM" src="https://github.com/user-attachments/assets/a70f6279-854c-49fa-991a-4b72d2bea11d" />
+" />
 
 Scenario: Alex
 Alex likes to study but finds it hard as his roommates blast music throughout the day and there are always constant distractions. He prefers to have a quiet space with preferably a white board to write out his notes. He tries to find a quiet space but always finds some type of conflict. He is looking for a quick and clean booking system to get a quiet space needed for his studies.
