@@ -35,7 +35,7 @@ Finding a system that makes his job around sorting and cancelling out rooms for 
 
 <img width="420" height="600" alt="23166b3a-1060-4a13-94f5-6420df811930" src="https://github.com/user-attachments/assets/f39d6d84-d5e9-4110-ac02-e3a563eaea6a" />
 
-Scenario: Jeff
+Scenario:
 Jeff just got assigned the task by his boss to make sure to schedule out the usable student rooms that need to be closed over the holidays. He wants to find a way to make this arduous process faster as there are so many assorted websites that he needs to go through to find all the rooms that he needs to close.
 
 
