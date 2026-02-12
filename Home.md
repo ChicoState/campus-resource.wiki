@@ -48,9 +48,7 @@ Description of experience/knowledge: Very basic website navigation experience, a
 Goals: It is a hassle to always have to re-reserve the room and he would like to be able to do recurring reservations. Also, the process of reserving large gathering rooms outside the library is tedious and there is no simple way to do it.
 
 
-
-
-
+<img width="1024" height="1536" alt="ChatGPT Image Feb 10, 2026, 01_42_21 PM" src="https://github.com/user-attachments/assets/b3f931bd-c8c7-4edd-844f-6b665c9df316" />
 Scenario One | Frat Bro Joe
 After a long afternoon at the gym, Joe gets a text from the fraternity’s president “Yo the house burnt down, we can't hold meetings there for the next three weeks.” Joe is worried because it is already difficult to reserve a large gathering room. He starts clicking through the room reservation system, already feeling overwhelmed by the number of options and forms, hoping there’s a simple way to reserve a large room for multiple weeks without messing it up. 
 
