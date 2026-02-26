@@ -29,15 +29,14 @@ Alex likes to study but finds it hard as his roommates blast music throughout th
 
 
 # Jeff
-45 year old male who lives in Chico, CA. He is a member of Chico State's college faculty with a Ph.D in education. 
+A 45 year old male who lives in Chico, CA. He is a member of Chico State's college faculty with a Ph.D in education. 
 Jeff is a father to two adult children, his wife works at a boutique. When he’s at home he enjoys spending time with his wife and watching sporting events on TV. His hobbies include gardening, tech, and working on his car. 
 Utilizes technology on a daily basis whether it be at work or at home he is pretty familiar with his way around a computer whether that be through some software or through website navigation.
-Goals:
-Finding a system that makes his job around sorting and cancelling out rooms for holidays easier.
+* Goals: Finding a system that makes his job around sorting and cancelling out rooms for holidays easier.
 
 <img width="420" height="600" alt="23166b3a-1060-4a13-94f5-6420df811930" src="https://github.com/user-attachments/assets/f39d6d84-d5e9-4110-ac02-e3a563eaea6a" />
 
-# Scenario:
+## Scenario:
 Jeff just got assigned the task by his boss to make sure to schedule out the usable student rooms that need to be closed over the holidays. He wants to find a way to make this arduous process faster as there are so many assorted websites that he needs to go through to find all the rooms that he needs to close.
 
 
