@@ -29,9 +29,7 @@ Alex likes to study but finds it hard as his roommates blast music throughout th
 
 
 # Jeff
-45 year old male, Lives in Chico, Ca
-College Faculty
-Ph.D in education.
+45 year old male who lives in Chico, CA. He is a member of Chico State's college faculty with a Ph.D in education. 
 Jeff is a father to two adult children, his wife works at a boutique. When he’s at home he enjoys spending time with his wife and watching sporting events on TV. His hobbies include gardening, tech, and working on his car. 
 Utilizes technology on a daily basis whether it be at work or at home he is pretty familiar with his way around a computer whether that be through some software or through website navigation.
 Goals:
