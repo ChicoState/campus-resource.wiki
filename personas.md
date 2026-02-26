@@ -1,7 +1,7 @@
 Personas and Scenarios
 
 Personas:
-# Dave
+## Dave
  
 * Age: 22
 * Gender: Male
