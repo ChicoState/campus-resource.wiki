@@ -9,7 +9,7 @@
 * Background: Dave is a full time engineering student in his final year of university at Chico State. He gets decent grades in his classes but often struggles with time management and his heavy workload. He often struggles to understand some of the difficult concepts which come up in his classes and homework. He is very comfortable with technology.
 * Goals: Dave would like to find out about tech lending resources, as the laptop he was using during his time at Chico recently bit the dust.
 
-
+***
 
 <img width="420" height="420" alt="ChatGPT Image Feb 10, 2026, 02_06_08 PM" src="https://github.com/user-attachments/assets/a70f6279-854c-49fa-991a-4b72d2bea11d" />
 
