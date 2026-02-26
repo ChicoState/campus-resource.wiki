@@ -14,7 +14,7 @@
 Dave needs to borrow a laptop as soon as possible and have all the administrative permissions on it so that he can install all the programs he needs for his labs and projects.This is due to the fact that his personal laptop recently stopped working and he does not have the money to afford a new one because of student loans.
 
 <img width="420" height="420" alt="ChatGPT Image Feb 10, 2026, 02_06_08 PM" src="https://github.com/user-attachments/assets/a70f6279-854c-49fa-991a-4b72d2bea11d" />
-# !!!Alex!!!
+# Alex
 * Age: 21
 * Gender: Male
 * Education: Undergraduate 
