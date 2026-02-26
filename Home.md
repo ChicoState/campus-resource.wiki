@@ -6,7 +6,7 @@
 ## UX Team Members
 
 * **[!!!Person A name!!!](!!!URL to Person A's published UX journal!!!)** - !!!List of Person A's primary contributions!!!
-* **[Natan Espino](https://github.com/ChicoState/ux-NatanEspino)** - Drafted Persona
+* **[Natan Espino](https://github.com/ChicoState/ux-NatanEspino)** - Drafted Personas, Drew Sketches
 * **[!!!Person C name!!!](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
 
 # User-Centered Design Artifacts
