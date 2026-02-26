@@ -20,9 +20,7 @@
 * Experience: Alex is familiar with technology and a 3rd year at Chico State. He enjoys spending time with his family on his weekends. He gets good grades and studies very frequently. His hobbies include sports, gambling, and video games. He has long days of classes and has a window of time for his study sessions.
 * Goals: He is looking to book a room so that he can have his quiet space to study.
 
-
-
-
+***
 
 <img width="420" height="600" alt="23166b3a-1060-4a13-94f5-6420df811930" src="https://github.com/user-attachments/assets/f39d6d84-d5e9-4110-ac02-e3a563eaea6a" />
 
@@ -32,7 +30,7 @@ Jeff is a father to two adult children, his wife works at a boutique. When he’
 Utilizes technology on a daily basis whether it be at work or at home he is pretty familiar with his way around a computer whether that be through some software or through website navigation.
 * Goals: Finding a system that makes his job around sorting and cancelling out rooms for holidays easier.
 
-
+***
 
 <img width="420" height="600" alt="ChatGPT Image Feb 10, 2026, 01_42_21 PM" src="https://github.com/user-attachments/assets/b3f931bd-c8c7-4edd-844f-6b665c9df316" />
 
@@ -41,6 +39,7 @@ Utilizes technology on a daily basis whether it be at work or at home he is pret
 * Description of experience/knowledge: Very basic website navigation experience, asks ChatGPT how to breathe. 
 * Goals: It is a hassle to always have to re-reserve the room and he would like to be able to do recurring reservations. Also, the process of reserving large gathering rooms outside the library is tedious and there is no simple way to do it.
 
+***
 
 # Scenarios:
 
