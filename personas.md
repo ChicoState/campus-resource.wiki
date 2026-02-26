@@ -1,6 +1,7 @@
 # Personas:
 
 <img width="420" height="600" alt="3a20976a-e640-46ec-8af3-092d5e68c361" src="https://github.com/user-attachments/assets/498874bf-6722-401d-b0ea-933de9685789" />
+
 # Dave
 * Age: 22
 * Gender: Male
