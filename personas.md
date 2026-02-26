@@ -1,7 +1,7 @@
 Personas and Scenarios
 
 Personas:
-# Dave:
+# Dave
  
 Age: 22
 Gender: Male
@@ -15,7 +15,7 @@ Goals: Dave would like to find out about tech lending resources, as the laptop h
 # Scenario:
 Dave needs to borrow a laptop as soon as possible and have all the administrative permissions on it so that he can install all the programs he needs for his labs and projects.This is due to the fact that his personal laptop recently stopped working and he does not have the money to afford a new one because of student loans.
 
-# Alex:
+# Alex
 Age: 21
 Gender: Male
 Education: Undergraduate 
@@ -29,7 +29,7 @@ Alex likes to study but finds it hard as his roommates blast music throughout th
 
 
 
-# Jeff:
+# Jeff
 45 year old male, Lives in Chico, Ca
 College Faculty
 Ph.D in education.
