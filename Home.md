@@ -5,7 +5,7 @@
 
 ## UX Team Members
 
-* **[!!!Person A name!!!](!!!URL to Person A's published UX journal!!!)** - !!!List of Person A's primary contributions!!!
+* **[Ido Aseo](https://github.com/ChicoState/ux-eyedeo)** - Created scenarios & personas, drew final divergent sketch
 * **[Natan Espino](https://github.com/ChicoState/ux-NatanEspino)** - Drafted Personas, Drew Sketches
 * **[!!!Person C name!!!](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
 
