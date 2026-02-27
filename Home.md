@@ -1,7 +1,7 @@
 
 # Campus Resource Manager
 
-Campus resources, such as print services and study room reservations, are often scattered across different websites with inconsistent, confusing, and dated user interfaces. This campus resource manager aims to unify the different websites into a single page with an intuitive interface which provides access to all the important resources that students may need
+Campus resources, such as print services and study room reservations, are often scattered across different websites with inconsistent, confusing, and dated user interfaces. This campus resource manager aims to unify the different websites into a single page with an intuitive interface that easily allows students to access any on-campus service they may need.
 
 ## UX Team Members
 
