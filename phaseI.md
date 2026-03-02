@@ -1,8 +1,7 @@
 # Phase I: Analyzing Users, Competitors, and Initial Designs
 
 ## Introduction
-
-!!! Describe the general problem that the project is trying to solve and the focus of this interval of work !!!
+The goal of this project is to create a single website which consolidates all commonly used online campus services into a single webpage where users can access everything they need. This phase of the project focuses on defining the problem which the website is trying to solve, defining the user base, analyzing competitors and alternatives, and drafting sketches for our initial design.
 
 ## Methods
 
