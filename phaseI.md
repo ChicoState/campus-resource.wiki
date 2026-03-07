@@ -1,7 +1,7 @@
 # Phase I: Analyzing Users, Competitors, and Initial Designs
 
 ## Introduction
-The goal of this project is to create a single website which consolidates all commonly used online campus services into a single webpage where users can access everything they need. This phase of the project focuses on defining the problem which the website is trying to solve, defining the user base, analyzing competitors and alternatives, and drafting sketches for our initial design.
+A common problem with University websites is that they often make it difficult for students to find specific campus resources like printing services, study room booking, and tech loaning, as these are often scattered across different pages . In addition, these pages have user interfaces with inconsistent quality and style. The goal of this campus resource manager is therefore to create a single website which consolidates all commonly used online campus services into a single webpage where students can access everything they need. This phase of the project focused on defining the problem which the website is trying to solve, defining the user base, analyzing competitors and alternatives, and drafting sketches for our initial design.
 
 ## Methods
 
