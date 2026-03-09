@@ -51,8 +51,25 @@ One of the biggest issues discovered during the evaluation was that the system r
 
 ## Conclusions
 
-!!! Discoveries derived from the methods and their findings. Interpret how the findings translate into new insights into UX design recommendations. Describe those recommendations and how they should shape future work. In this section, include the new design recommendations based on the latest user insights. !!!
+Across both the competitive analysis and heuristic evaluation, a consistent issue emerged: campus services are **functionally effective but distributed across multiple independent websites**. Students are often required to rely on prior knowledge of where services are located, increasing cognitive load and reducing efficiency. The primary usability problem is not a lack of features, but rather **limited integration and poor discoverability**.
 
+The heuristic evaluation reinforced this finding, particularly in areas such as recognition rather than recall and flexibility of use. These results indicate that students would benefit from a system that reduces navigation steps and supports intuitive discovery of services.
+
+Based on these findings, the Campus Resource Scheduler should prioritize:
+
+* Centralizing commonly used campus services into one interface
+
+* Designing navigation around recognition instead of recall
+
+* Reducing the number of steps required to complete common tasks
+
+* Maintaining a consistent and unified design language
+
+Future design work should focus on prototyping streamlined task flows and testing whether students can quickly locate and access services without prior knowledge of the system.
 ## Caveats
 
-!!! Considerations and/or limitations to the methods you chose and the findings/conclusions drawn from them. In other words, give warnings if there are limitations to your research such as not being able to find enough users of a particular demographic, the methods not being able to expose certain information, assumptions you made, etc. !!!
+Several limitations should be considered when interpreting these findings. First, the competitive and heuristic evaluations were conducted by a small team (n = 4), which may introduce bias in scoring and interpretation. Although Nielsen’s heuristics provide a structured framework, our ratings are still based on evaluator judgment rather than user testing.
+
+Second, this phase did not include direct user interviews, surveys, or usability testing with actual students. As a result, conclusions about user frustrations and navigation difficulties are inferred from system analysis rather than validated through observed user behavior. This may limit the validity of the findings. Additionally, the personas developed were based on assumed user types rather than primary research data. While they help guide design thinking, they may oversimplify the diversity of student needs and usage patterns.
+
+Future phases should include usability testing with representative students to validate assumptions about navigation difficulties and task efficiency. Gathering real user feedback will help confirm whether the identified issues accurately reflect student experiences and will allow the design to be refined accordingly.
