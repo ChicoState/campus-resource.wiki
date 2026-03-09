@@ -63,7 +63,7 @@ Based on these findings, the Campus Resource Scheduler should prioritize:
 
 * Reducing the number of steps required to complete common tasks
 
-* Maintaining a consistent and unified design language
+* Using consistent layouts, navigation, and interaction patterns across all services
 
 Future design work should focus on prototyping streamlined task flows and testing whether students can quickly locate and access services without prior knowledge of the system.
 ## Caveats
