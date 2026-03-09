@@ -15,8 +15,39 @@ The team also created personas and scenarios to better understand the types of u
 These research methods helped our team better understand how current campus resource websites work and what issues students may face when trying to use them. The insights gained from this analysis helped guide the design decisions for our Campus Resource Scheduler.
 
 ## Findings
+### Competitive Analysis
+The competitive analysis revealed that campus resources are currently spread across multiple websites, which can make it difficult for students to quickly find the services they need. Many of the existing systems provide useful functionality, but they often require users to navigate through multiple pages before reaching the correct resource. This creates unnecessary steps and can make the process confusing for students who are trying to complete simple tasks such as printing documents, reserving study rooms, or borrowing technology.
 
-!!! For each research method, detail each of the findings to clarify new discoveries of users' needs !!!
+Another finding was that many of the current systems are very specialized and only focus on one service. For example, the Cat Prints website is only used for printing services, while the Technology Lending page only lists technology that can be borrowed. Because these services are separated across different websites, students must already know where to go before they can access them. This reinforces the need for a centralized system that brings multiple campus resources together in one place.
+
+| Competitor | Strengths | Weaknesses |
+| :--- | :--- | :--- |
+| Chico State Website | Official university website with a large amount of information about campus services and resources. | Difficult to navigate and resources are spread across many pages, often redirecting users to other websites. |
+| Meriam Library | Allows students to search for books (online and physical), reserve study rooms, and access other resources in one place. | Navigation can still be confusing and requires multiple steps to reach certain services. |
+| Cat Prints | Provides all printing options students may need and focuses only on printing functionality. | Only supports printing services and has limited mobile support. |
+| Technology Lending Page | Shows available technology that students can borrow and where it can be checked out from. | Items cannot be reserved directly and images can take time to load. |
+
+Overall, these findings showed that many campus services are not well integrated with each other. Users often need to move between multiple websites to complete different tasks. This supported the main goal of our project, which is to create a single system that makes campus resources easier to locate and use.
+
+### Heuristic Evaluation
+While heuristic evaluations were done for multiple competitors, the Meriam Library system provided the most relevant comparison because it already acts as a partial hub for campus resources.
+
+The evaluation showed that the system performs reasonably well in areas such as error prevention, documentation, and visibility of system status. For example, the system clearly shows which study rooms are available and prevents users from selecting time slots that are already reserved or have already passed. However, the evaluation also revealed several usability issues related to navigation and efficiency. The system relies heavily on users already knowing where to go, which makes it harder for new users to quickly find the resources they need.
+
+| Heuristic | Score (1-10) |
+| --------- | ------------ |
+| Visibility of System Status | 7 |
+| Match Between System and the Real World | 2 |
+| User Control and Freedom | 4 |
+| Consistency and Standards | 5 |
+| Error Prevention | 9 |
+| Recognition Rather Than Recall | 1 |
+| Flexibility and Efficiency of Use | 2 |
+| Aesthetic and Minimalist Design | 6 |
+| Help Users Recognize and Recover from Errors | 8 |
+| Help and Documentation | 8 |
+
+One of the biggest issues discovered during the evaluation was that the system relies heavily on recall instead of recognition, meaning users must remember where certain features are located rather than being guided by the interface. The navigation process also requires several steps before users can reach the booking page, which reduces efficiency. These findings highlight the importance of designing a system where important campus resources are easier to discover and access from a single location.
 
 ## Conclusions
 
