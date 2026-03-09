@@ -7,7 +7,8 @@ Campus resources, such as print services and study room reservations, are often 
 
 * **[Ido Aseo](https://github.com/ChicoState/ux-eyedeo)** - Created scenarios & personas, drew final divergent sketch
 * **[Natan Espino](https://github.com/ChicoState/ux-NatanEspino)** - Drafted Personas, Drew Sketches
-* **[!!!Person C name!!!](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
+* **[Kamrin Bains](https://chicostate.github.io/ux-kamrinbains/)** - Created scenarios & personas, Drew sketches, Contributed to Wireframes
+* **[!!!Person D name!!!](!!!URL to Person D's published UX journal!!!)** - !!!List of Person D's primary contributions!!!
 
 # User-Centered Design Artifacts
 
