@@ -8,7 +8,7 @@ Campus resources, such as print services and study room reservations, are often 
 * **[Ido Aseo](https://github.com/ChicoState/ux-eyedeo)** - Created scenarios & personas, drew final divergent sketch
 * **[Natan Espino](https://github.com/ChicoState/ux-NatanEspino)** - Drafted Personas, Drew Sketches
 * **[Kamrin Bains](https://chicostate.github.io/ux-kamrinbains/)** - Created scenarios & personas, Drew sketches, Contributed to Wireframes
-* **[!!!Person D name!!!](!!!URL to Person D's published UX journal!!!)** - !!!List of Person D's primary contributions!!!
+* **[Tanner Swanson](https://github.com/ChicoState/ux-tjswanson05)** - Created scenarios & personas, Contributed to Wireframes, drew sketches, 
 
 # User-Centered Design Artifacts
 
@@ -21,7 +21,16 @@ Campus resources, such as print services and study room reservations, are often 
 
 **Executive Summary**
 
-!!!Put phase I Executive Summary here!!!
+* Competitive analysis showcased weakeness across all competetitors that were analyzed. 
+* Heuristic Evaulation of competitors showcased friction points: too many steps, confusing navigation paths.  
+* User of this product would want something streamlined and centralized as to not navigate through a maze of hyperlinks. 
+* User's should feel in control so that errors are easily reduced.
+* Development of personas and scenarios confirmed the user wants.
+  * Straightforward UI for ease of use
+  * Reliable access
+* Early sketches showcase centralized and simplified UI to help user needs. 
+
+
 
 [Full phase I report](phaseI/)
 
