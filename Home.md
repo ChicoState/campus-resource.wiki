@@ -21,8 +21,8 @@ Campus resources, such as print services and study room reservations, are often 
 
 **Executive Summary**
 
-* Competitive analysis showcased weakeness across all competetitors that were analyzed. 
-* Heuristic Evaulation of competitors showcased friction points: too many steps, confusing navigation paths.  
+* Competitive analysis showcased weakness across all competitors that were analyzed. 
+* Heuristic Evaluation of competitors showcased friction points: too many steps, confusing navigation paths.  
 * User of this product would want something streamlined and centralized as to not navigate through a maze of hyperlinks. 
 * User's should feel in control so that errors are easily reduced.
 * Development of personas and scenarios confirmed the user wants.
