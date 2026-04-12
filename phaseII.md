@@ -1,4 +1,4 @@
-# Phase I: Refining interaction and designing wireframes
+# Phase II: Refining interaction and designing wireframes
 
 ## Introduction
 A brief summary of the UX team's focus for this phase of work.
