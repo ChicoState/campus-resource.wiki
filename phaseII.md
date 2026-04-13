@@ -18,7 +18,7 @@ These methods helped the team evaluate the usability of the wireframes and gathe
 
 
 ## Findings
-For each method, detail each finding for each method to clarify new discoveries of users' needs
+### Cognitive Walkthrough
 
 ## Conclusions
 Discoveries derived from the methods and their findings. Interpret how the findings translate into new insights into UX design recommendations. Describe those recommendations and how they should shape future work. In this section, include the new design recommendations based on the latest user insights.
