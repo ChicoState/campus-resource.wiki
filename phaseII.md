@@ -24,9 +24,13 @@ The feedback that the evaluators gave for the initial wireframes generally indic
 The main issue with the initial wireframes was that they did not have any interface to book a room for a specific day and time, only a vague schedule button which does not indicate what date/time the room is being booked for, or if it is already reserved. This vague interface could easily make users unsure of how to complete/continue the booking process, so it was important to improve it. To improve the interface, text was first added to the scheduling window to indicate there would be a calendar of the availability for the room in the large rectangular box in the center of the window. Additionally, new wireframes were created to indicate what happens after clicking the schedule button. These new interfaces show new pop-up windows which allow the user to pick the day/time they would like to schedule the room for via drop-down menus. After the user selects this date and time, a reserve button lights up indicating that it can be pressed. Pressing this button causes a final dialog window to appear indicating that the room has been reserved for the specified date/time. In addition to these changes, a checkbox was added to the room booking catalog which when checked would allow users to filter by rooms that are available on the same day that the user is booking. Though not mentioned in the wireframe evaluations, this was added out of consideration for users who are using the interface to try and book a room that same day.
 
 ### Informal Feedback From Students
+The answers to the first question which was asked indicated that students were confused about where to start when trying to book resources, and that they had trouble finding contact information and office-hours schedules for professors.
 
+The answers to the second question indicated that students would appreciate if the campus resource website could also be used to schedule meetings with professors on campus.
 
+The concern about confusion in figuring out where to start to book resources we feel was already addressed by our initial wireframes, as we tried to make it as clear as possible where to go for a specific resource by including large tabs at the top of the page which are clearly labelled with the resource they take the user to when clicked.
 
+The suggestion to add contact information and meeting scheduling with professors as resources to the site is a reasonable one, however we have not yet taken action to implement these features in our wireframes, though we may consider adding these functionalities as we continue with the UX design for the Campus Resource Manager site.
 
 
 
