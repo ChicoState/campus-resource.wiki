@@ -19,6 +19,8 @@ These methods helped the team evaluate the usability of the wireframes and gathe
 
 ## Findings
 ### Cognitive Walkthrough
+The feedback that the evaluators gave for the initial wireframes generally indicated that for the "Alex" persona and scenario, it is clear where the user would need to go and what specific actions they would need to complete in the interface to book a room for studying. There were a few minor issues pointed out by the evaluators that needed to be fixed, however.
+
 
 ## Conclusions
 Discoveries derived from the methods and their findings. Interpret how the findings translate into new insights into UX design recommendations. Describe those recommendations and how they should shape future work. In this section, include the new design recommendations based on the latest user insights.
