@@ -23,8 +23,8 @@ The feedback that the evaluators gave for the initial wireframes generally indic
 
 The main issue with the initial wireframes was that they did not have any interface to book a room for a specific day and time, only a vague schedule button which does not indicate what date/time the room is being booked for, or if it is already reserved. This vague interface could easily make users unsure of how to complete/continue the booking process, so it was important to improve it. To improve the interface, text was first added to the scheduling window to indicate there would be a calendar of the availability for the room in the large rectangular box in the center of the window. Additionally, new wireframes were created to indicate what happens after clicking the schedule button. These new interfaces show new pop-up windows which allow the user to pick the day/time they would like to schedule the room for via drop-down menus. After the user selects this date and time, a reserve button lights up indicating that it can be pressed. Pressing this button causes a final dialog window to appear indicating that the room has been reserved for the specified date/time. In addition to these changes, a checkbox was added to the room booking catalog which when checked would allow users to filter by rooms that are available on the same day that the user is booking. Though not mentioned in the wireframe evaluations, this was added out of consideration for users who are using the interface to try and book a room that same day.
 
-* [Initial Wireframes](url)
-* [Revised Wireframes](url)
+### Informal Feedback Students
+
 
 
 
