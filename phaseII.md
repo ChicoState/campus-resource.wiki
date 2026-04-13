@@ -5,10 +5,15 @@ A brief summary of the UX team's focus for this phase of work.
 
 ## Methods
 To further evaluate and refine the design of the Campus Resource Scheduler, our UX team used additional research methods that focused on user interaction and usability. These methods helped the team examine how users would move through the system and gather feedback on whether the design was clear and useful. The main research methods used in this phase were cognitive walkthroughs and informal feedback collection.  
+
 The first method used was a cognitive walkthrough. This method was chosen because it helps evaluators examine how easily a user can move through a design to complete a task and whether the interface provides enough clarity at each step. External evaluators (n = 4), consisting of members from other UX teams in the class, participated in the cognitive walkthrough. The evaluators reviewed the team’s wireframes and used the persona and scenario of Alex, an undergraduate student whose goal was to reserve a quiet study room. This scenario was used to guide evaluators through the task the user would be expected to complete in the system.  
+
 During the cognitive walkthrough, the evaluators were asked to first list each step they believed the user would take in order to complete the scenario. For each step, they then answered two questions: whether the user would know what to do at that step, and whether the user would know that they had done the right thing and were making progress toward the goal if they completed the correct action. The evaluators kept notes throughout this process to document their observations for each step. This allowed the team to review how well the wireframes supported the user’s decision making and progress through the task.  
+
 The second method used was informal feedback collection. This method was used to gather general input from students about their experiences accessing campus resources online and to learn what additional features they believed would be useful in the project. To collect this feedback, the Software Engineering (SE) team presented the project during a demonstration to a classroom of undergraduate software engineering students. During the demonstration, the students were asked a small set of open ended questions to guide discussion and responses.  
+
 The questions asked during the demonstration were: “What difficulties do you as a student have when accessing campus resources online?” and “What other features do you think our project should have?” These questions were chosen to help the team better understand common student frustrations with current campus systems and to gather suggestions that could influence later design improvements. Using informal feedback in this way gave the team a broader view of student expectations and allowed additional user perspectives to be considered alongside the cognitive walkthrough.
+
 These methods helped the team evaluate the usability of the wireframes and gather user centered input to support continued enhancement of Campus Resource Scheduler.
 
 
