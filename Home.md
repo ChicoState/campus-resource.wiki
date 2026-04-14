@@ -38,7 +38,7 @@ Campus resources, such as print services and study room reservations, are often 
 
 **Executive Summary**
 
-!!!Put phase II Executive Summary here!!!
+* 
 
 [Full phase II report](phaseII/)
 
