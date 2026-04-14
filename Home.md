@@ -38,7 +38,13 @@ Campus resources, such as print services and study room reservations, are often 
 
 **Executive Summary**
 
-* 
+* Focused on the improvement of usability and interaction 
+* Expanded wireframes to better showcase user interaction.
+* Conducted cognitive walkthroughs (n=4) to visualize clarity of wireframes.
+* Gathered informal feedback
+* Found that navigation was clear, but scheduling lacked necessary detail.
+* Identified potential features to be added.
+* Acknowledged the limitations of small sample size.
 
 [Full phase II report](phaseII/)
 
