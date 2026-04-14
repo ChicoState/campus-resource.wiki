@@ -19,3 +19,5 @@
 <img width="720" height="512" alt="Wireframe - 9" src="https://github.com/user-attachments/assets/bdf88265-9524-4f6d-87a6-d99d433667ff" />
 
 <img width="720" height="512" alt="Wireframe - 10" src="https://github.com/user-attachments/assets/852ad389-0b91-459c-bd01-2ea93e82f202" />
+
+Current wireframe showcases the basic user flow throughout the entirety of the application with the stipulation of loanable section showcasing details of the item that is being loaned rather than available time slots for booking. This basic user flow allows for the most streamlines service when it comes to utilizing the resources available to a student on a college campus.
