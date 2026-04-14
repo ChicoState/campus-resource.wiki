@@ -3,7 +3,7 @@
 ## Introduction
 In Phase II of our sprint, we shifted our focus to improving how users interact with the system and making the experience more fluid throughout. After insights from the first phase, we shifted toward refining design to make it more streamlined. 
 
-During this phase, we updated our wireframes to allows a better reflection of user interaction while addressing areas that caused confusion. Our goal was to make the process of utilizing campus resources as straightforward as possible. Through the combination of evaluations methods and feedback from fellow students we were able to visual what worked and what needed fine tuning.
+During this phase, we updated our wireframes to allow a better reflection of user interaction while addressing areas that caused confusion. Our goal was to make the process of utilizing campus resources as straightforward as possible. Through the combination of evaluation methods and feedback from fellow students, we were able to visual what worked and what needed fine tuning.
 
 ## Methods
 To further evaluate and refine the design of the Campus Resource Scheduler, our UX team used additional research methods that focused on user interaction and usability. These methods helped the team examine how users would move through the system and gather feedback on whether the design was clear and useful. The main research methods used in this phase were cognitive walkthroughs and informal feedback collection.  
