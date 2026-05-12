@@ -6,7 +6,7 @@ Campus resources, such as print services and study room reservations, are often 
 ## UX Team Members
 
 * **[Ido Aseo](https://github.com/ChicoState/ux-eyedeo)** - Created scenarios & personas, drew final divergent sketch
-* **[Natan Espino](https://github.com/ChicoState/ux-NatanEspino)** - Drafted Personas, Drew Sketches, Contributed to Wireframes
+* **[Natan Espino](https://github.com/ChicoState/ux-NatanEspino)** - Drafted Personas, Drew Sketches, Contributed to Wireframes, Assisted in Conducting User Tests
 * **[Kamrin Bains](https://chicostate.github.io/ux-kamrinbains/)** - Created scenarios & personas, Drew sketches, Contributed to Wireframes
 * **[Tanner Swanson](https://github.com/ChicoState/ux-tjswanson05)** - Created scenarios & personas, Contributed to Wireframes, Drew sketches
 
