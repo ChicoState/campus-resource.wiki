@@ -1,4 +1,4 @@
-##Introduction
+## Introduction
 
 ## Methods
 To further evaluate the Campus Resource Scheduler, our UX team conducted a usability test with participants using a locally hosted working prototype of the website. This prototype was more interactive than a Figma prototype and allowed users to navigate through the system in a way that was closer to using a real website. This method was chosen because it allowed the team to observe how users interacted with the system directly and identify areas where the website was easy to use, confusing, or in need of improvement. This phase used a formative testing approach because the goal was to gather feedback that could help refine the design rather than simply measure the final success of the product.  
