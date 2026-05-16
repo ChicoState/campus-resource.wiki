@@ -1,1 +1,0 @@
-https://github.com/[ChicoState/campus-resource](https://github.com/ChicoState/campus-resource) 

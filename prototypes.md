@@ -1,0 +1,1 @@
+https://github.com/ChicoState/campus-resource.git
