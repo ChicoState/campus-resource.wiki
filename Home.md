@@ -15,7 +15,7 @@ Campus resources, such as print services and study room reservations, are often 
 * [Personas and Scenarios](personas/)
 * [Sketches and Diagrams](sketches/)
 * [Wireframes](wireframes/)
-* [Prototype](#) - Coming Soon
+* [Prototype](prototypes/)
 
 # Phase I: Analyzing Users, Competitors, and Initial Designs
 
