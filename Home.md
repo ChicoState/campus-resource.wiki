@@ -52,7 +52,15 @@ Campus resources, such as print services and study room reservations, are often 
 
 **Executive Summary**
 
-!!!Put phase II Executive Summary here!!!
+* Conducted usability test with 5 participants (n=5) utilizing our locally hosted prototype.
+* All three tasks were successfully completed by each participant.
+* Mean scores ranged from 4.4-4.8 out of 5, indicating intuitive and easily navigated workflows.
+* Campus Resource Scheduler was unanimously preferred compared to normal campus resource websites.
+* Identified key issues
+* * No display of reservation duration
+* * Double booking of the same timeslot is capable
+* * Admin removal of resources is not immediately noticiable
+
 
 [Full phase III report](phaseIII/)
 
