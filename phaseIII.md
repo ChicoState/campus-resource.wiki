@@ -40,6 +40,7 @@ Similarly to the other two tasks, all the participants were able to quickly comp
 ### Debrief
 When asked about improvements which could be made to the interface, the additional improvements suggested (that were not mentioned previously) were to add the ability to book things for multiple hours, and to add a homepage. When asked about additional features or functionality that they would like to see, the participants suggested to add clubs to the interface, rooms booking for the WREC, a section to order graduation materials, and to add functionality for all currently available campus resources to the site. When asked to compare the Campus Resource Manager to existing sites for accessing campus resources, all of the participants stated that the Campus resource manager was better than current solutions, with the participants praising centralization of the resources, saying it makes the process of booking resources easier and faster.
 
+## Conclusion
+
 ## Caveats
 
-## Conclusion
