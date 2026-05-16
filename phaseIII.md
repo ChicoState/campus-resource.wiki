@@ -1,3 +1,4 @@
+##Introduction
 
 ## Methods
 To further evaluate the Campus Resource Scheduler, our UX team conducted a usability test with participants using a locally hosted working prototype of the website. This prototype was more interactive than a Figma prototype and allowed users to navigate through the system in a way that was closer to using a real website. This method was chosen because it allowed the team to observe how users interacted with the system directly and identify areas where the website was easy to use, confusing, or in need of improvement. This phase used a formative testing approach because the goal was to gather feedback that could help refine the design rather than simply measure the final success of the product.  
@@ -38,3 +39,7 @@ Similarly to the other two tasks, all the participants were able to quickly comp
 
 ### Debrief
 When asked about improvements which could be made to the interface, the additional improvements suggested (that were not mentioned previously) were to add the ability to book things for multiple hours, and to add a homepage. When asked about additional features or functionality that they would like to see, the participants suggested to add clubs to the interface, rooms booking for the WREC, a section to order graduation materials, and to add functionality for all currently available campus resources to the site. When asked to compare the Campus Resource Manager to existing sites for accessing campus resources, all of the participants stated that the Campus resource manager was better than current solutions, with the participants praising centralization of the resources, saying it makes the process of booking resources easier and faster.
+
+## Caveats
+
+## Conclusion
