@@ -57,9 +57,11 @@ Campus resources, such as print services and study room reservations, are often 
 * Mean scores ranged from 4.4-4.8 out of 5, indicating intuitive and easily navigated workflows.
 * Campus Resource Scheduler was unanimously preferred compared to normal campus resource websites.
 * Identified key issues
-* * No display of reservation duration
-* * Double booking of the same timeslot is capable
-* * Admin removal of resources is not immediately noticiable
+  * No display of reservation duration
+  * Double booking of the same timeslot is capable
+  * Admin removal of resources is not immediately noticeable
+* Participants suggested additions such as a homepage, multi-session booking, and expanded resource coverage.
+* Acknowledged the limitation of the small sample size and local environment.
 
 
 [Full phase III report](phaseIII/)
